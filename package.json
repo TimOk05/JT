@@ -1,0 +1,23 @@
+{
+  "name": "jt-the-barber-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/server.mjs",
+    "check": "node --check app.js && node --check scripts/server.mjs && node --check scripts/build.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "playwright test",
+    "copycheck": "node scripts/copycheck.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "axe-core": "4.14.1",
+    "dictionary-en-gb": "3.0.0",
+    "nspell": "2.1.5",
+    "write-good": "1.0.8"
+  }
+}
